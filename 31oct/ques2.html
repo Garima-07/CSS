@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 150px;
+            width:150px;
+            background-color: lightcoral;
+            font-size:x-large;
+            color:brown;
+            border:4px solid black;
+            border-radius:20px;
+            animation-name: grow;
+            animation-duration:8s;
+            animation-delay:1s;
+            animation-iteration-count:infinite;
+            animation-direction:alternate;
+        }
+        @keyframes grow{
+            0%{transform: rotate(30deg) scale(1.5),translate(50px);background-color: cadetblue;}
+            50%{transform: rotate(-9deg) scale(2) translate(-20px);background-color: cornflowerblue;}
+            100%{transform: rotate(-58deg) scale(0.5) translate(69px);background-color: darkblue;}
+        }
+    </style>
+</head>
+<body>
+    <div>
+        Animation
+    </div>
+</body>
+</html>

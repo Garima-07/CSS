@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Styled List</title>
+  <style>
+    /* Style only direct <li> children of the top-level <ul> */
+    ul > li {
+      background-color: lightblue;
+      padding: 5px;
+      margin: 4px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <ul>
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>
+      Item 3 with sublist
+      <ul>
+        <li>Subitem 3.1</li>
+        <li>Subitem 3.2</li>
+      </ul>
+    </li>
+    <li>Item 4</li>
+  </ul>
+
+</body>
+</html>

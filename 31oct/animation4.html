@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ball</title>
+</head>
+<style>
+    body{
+        background-color:red
+    }
+    div{
+        border:3px solid black;
+        background-color:beige;
+        border-radius:50%;
+        height:100px;
+        width:100px;
+        animation-name:ball1;
+        animation-duration:10s;
+        animation-iteration-count:infinite;
+        position:relative;
+      /* opacity:0.1  */
+    }
+
+    @keyframes ball1{
+
+        0%{top:0px; left:0px} 
+        30%{top:600px;;left: 300px;} 
+        65%{top: 0px;left:600px} 
+        80%{top:600px;left:900px} 
+        100%{top:0px;left:1020px}
+    }
+    @keyframes ball{
+
+        0%{transform: scale(1);top:0px; left:0px} 
+        15%{transform:scale(1);top:600px;;left: 450px;} 
+        25%{transform:rotate(90deg) scale(1);top: 900px;left:800px} 
+        40%{transform:rotate(180deg) scale(2);top:400px;left:500px} 
+        55%{transform:rotate(270deg) scale(2);top:0px;left:800px}
+        70%{transform:rotate(180deg) scale(2);top:400px;left:500px} 
+        80%{transform:rotate(90deg) scale(2);top:0px;left:400px}
+        90%{transform:rotate(60deg) scale(2);top:400px;left:250px}
+        100%{transform:rotate(30deg) scale(2);top:0px; left:0px}  
+    }
+    
+</style>
+<body>
+    <div>
+       
+    </div>
+</body>
+</html>
